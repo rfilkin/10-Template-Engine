@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/stevetrilogy/unit10hw#readme",
   "dependencies": {
-    "inquirer": "^15.0.0"
+    "inquirer": "^16.0.1"
   },
   "devDependencies": {
     "jest": "^30.5.2"
